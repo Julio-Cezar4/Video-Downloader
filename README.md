@@ -1,16 +1,26 @@
-# Zeus Video Downloader
+# Hera Video Downloader
 
-Repositório de versões do **Zeus Video Downloader**, programa para Windows que baixa vídeos e áudios do YouTube,
+Repositório de versões do **Hera Video Downloader**, programa para Windows que baixa vídeos e áudios do YouTube,
 Instagram, Facebook, TikTok, X, Vimeo, SoundCloud e muitos outros sites, em MP4 ou MP3, escolhendo a qualidade.
 
 ## Instalar
 
-1. Baixe o **`ZeusVideoDownloader-Setup-x.y.z.exe`** da [versão mais recente](../../releases/latest).
+1. Baixe o **`HeraVideoDownloader-Setup-x.y.z.exe`** da [versão mais recente](../../releases/latest).
 2. Abra o arquivo. Se aparecer *"O Windows protegeu o computador"*, clique em **Mais informações → Executar assim mesmo**
    (o programa não tem assinatura digital paga).
-3. Na primeira vez que abrir, ele baixa os componentes de que precisa (cerca de 150 MB). Depois é só colar o link.
+3. Na primeira vez que abrir, ele baixa os componentes de que precisa (cerca de 150 MB). Depois é só colar os links.
 
-O programa **se atualiza sozinho**: ao abrir, ele confere aqui se há versão nova e instala automaticamente.
+## Como usar
+
+- Cole um link em cada caixa: quando você preenche uma, aparece outra embaixo. Depois clique em **Adicionar à fila**.
+- Cada vídeo da fila vem em MP4, mas dá para trocar para MP3 e escolher a qualidade de cada um.
+- Os arquivos vão para a pasta Downloads; dá para trocar em **Salvar em → Alterar**.
+- A aba **Histórico** guarda o que você já baixou, com o botão **Baixar de novo**.
+
+## Atualizações
+
+Ao abrir, o programa confere aqui se há versão nova. Se houver, aparece um aviso com o botão
+**Atualizar agora**; ele baixa e instala a versão nova e reabre sozinho.
 
 ## Dicas
 
